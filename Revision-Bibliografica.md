@@ -27,3 +27,7 @@ Las Redes Definidas por Software (SDN) ofrecen una mayor flexibilidad y personal
 Las redes definidas por software (SDN) ofrecen ventajas como la escalabilidad, flexibilidad, ahorro de costes, agilidad, seguridad mejorada, mejora del time-to-market y simplicidad en comparación con las redes tradicionales basadas en hardware. Las limitaciones incluyen la necesidad de una gestión más sofisticada y la dependencia de tecnologías emergentes.
 ### **Estudio e implementación de tecnologías overlay en redes definidas por software SDN** Tomado de http://hdl.handle.net/10609/147211
 La SDN ofrece mayor flexibilidad y adaptabilidad al permitir la programación de aplicaciones que controlan el comportamiento de los dispositivos de conmutación, mientras que las redes tradicionales requieren configuraciones manuales y estáticas. Además, la SDN permite la separación del plano de datos y el plano de control para simplificar las tareas de conmutación y enrutamiento. Los autores de ambos textos proponen el estudio y análisis de las redes SDN para su implementación en entornos teóricos y prácticos.
+Otras posibles fuentes
+* https://revistas.utm.edu.ec/index.php/Informaticaysistemas/article/download/3951/3964
+* http://repositorio.ug.edu.ec/handle/redug/59942
+* https://doi.org/10.7764/tesisUC/ING/29425
