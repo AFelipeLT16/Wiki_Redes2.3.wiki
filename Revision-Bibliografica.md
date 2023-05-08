@@ -1,4 +1,27 @@
 # Revision Bibliografica
+## Que es SDN
+### **SDN Redes Definidas por Software usando MiniNet.** tomado de https://incyt.upse.edu.ec/ciencia/revistas/index.php/rctu/article/view/489/555
+SDN se puede describir como un enfoque de red que permite a los operadores de red configurar, rastrear, cambiar y controlar la operación de la red mediante programación a través de interfaces abiertas como el protocolo OpenFlow. La SDN transforma la operación, gestión y configuración de las infraestructuras de red. La vista de SDN se basa en separar el plano de datos del plano de control. SDN propone concentrar la inteligencia de red, un solo componente de red al distinguir el mecanismo de reenvío de paquetes de datos (plano de datos) del proceso de enrutamiento (plano de control)
+### **Conceptualización de SDN y NFV** Tomado de: http://scielo.senescyt.gob.ec/scielo.php?pid=S1390-67122016000100029&script=sci_arttext
+La Open Networking Foundation (ONF) define SDN de la siguiente forma: “Software-Defined Networking (SDN) es una arquitectura emergente que es dinámica, manejable, rentable y adaptable, haciéndola ideal para la naturaleza de banda ancha dinámica de las aplicaciones actuales. Esta arquitectura desvincula las funciones de control y reenvío de la red, permitiendo al control de la red hacerse programable directamente y quedando abstraída la infraestructura subyacente para las aplicaciones y los servicios de red.
+### **Software-Defined Networking: Why We Like It and How We Are Building On It** Tomado de:https://www.cisco.com/c/dam/en_us/solutions/industries/docs/gov/cis13090_sdn_sled_white_paper.pdf
+es una arquitectura de red que desacopla los planos de control y datos, moviendo el plano de control (inteligencia de red y creación de políticas) a una aplicación llamada controlador. Cisco aboga por una visión más amplia de SDN que incorpore múltiples modelos para la programabilidad de la red, además del modelo de controlador/agente definido por la ONF para OpenFlow
+### **The Fortinet SDN Security Framework Agile Security for Software-Defined Networks and Data Centers** tomado de: https://www.fortinet.com/content/dam/fortinet/assets/white-papers/SDN-Security-Framework-WhitePaper.pdf 
+Las redes definidas por software (SDN) están comenzando a tener un impacto profundo no solo en la red del centro de datos, sino también en la seguridad de la red. A medida que los proveedores de redes ingresan al mercado con conmutadores programables, controladores de red y herramientas de orquestación, la exageración inicial está dando paso a soluciones reales e implementables. A medida que SDN se convierte en un tema estratégico para los equipos de infraestructura y redes de TI, no debe planificarse de forma aislada, sino como un componente de una evolución más grande del centro de datos.
+## ¿Por que es importante?
+### **Aplicaciones de SDN en infraestructura de redes** tomado de: https://cienciadigital.org/revistacienciadigital2/index.php/CienciaDigital/article/download/1539/3893/
+se muestra como un paradigma emergente que está cambiando la forma en que se
+administran las redes al separar el plano de control del plano de datos y hacer que las redes
+sean programables. La separación genera flexibilidad, automatización, orquestación y ofrece
+ahorros tanto en gastos de capital como operativos.
+### **Aplicaciones de SDN en infraestructura de redes educativas** Tomado de: https://repository.udistrital.edu.co/bitstream/handle/11349/15613/BarreraPerezMiguelAngel2018.pdf?sequence=1
+Un caso de uso serían los trenes de alta velocidad, donde habitualmente se pierde la cobertura debido a los cambios de estación de radio, pero gracias a la combinación de SDN y NFV, el servicio podría resituarse fácilmente siguiendo al usuario y de manera transparente a éste
+### ** 
+Administración centralizada: Toda la inteligencia de la red queda centralizada como una
+única entidad lógica frente a todas las aplicaciones, motores de políticas y demás
+dispositivos, permitiendo una configuración y orquestación dinámica frente a cualquier
+nuevo requerimiento. Adicionalmente SDN interactúa y relaciona el hardware con el
+software, facilitando la administración de cualquier dispositivo físico o virtual en la red.
 ## Tipos de SDN
 ### **Hybrid Networking SDN y SD-WAN: Interoperabilidad de arquitecturas de redes tradicionales y redes definidas por software en la era de la digitalización** Tomado de http://sedici.unlp.edu.ar/handle/10915/136235
 La presente tesis examina la evolución de las redes empresariales hacia el paradigma SDN, incluyendo SD-Access, SD-Data Center y SD-WAN. Se abordan los fundamentos de estas tecnologías, la programabilidad de hardware abierto y la implementación de protocolos estandarizados de próxima generación. Se realizan pruebas de concepto en ambientes de emulación y con equipos físicos, lo que valida la integración de SDN basadas en programabilidad con redes tradicionales.
