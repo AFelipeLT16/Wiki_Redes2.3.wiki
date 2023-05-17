@@ -16,12 +16,8 @@ sean programables. La separación genera flexibilidad, automatización, orquesta
 ahorros tanto en gastos de capital como operativos.
 ### **Aplicaciones de SDN en infraestructura de redes educativas** Tomado de: https://repository.udistrital.edu.co/bitstream/handle/11349/15613/BarreraPerezMiguelAngel2018.pdf?sequence=1
 Un caso de uso serían los trenes de alta velocidad, donde habitualmente se pierde la cobertura debido a los cambios de estación de radio, pero gracias a la combinación de SDN y NFV, el servicio podría resituarse fácilmente siguiendo al usuario y de manera transparente a éste
-### ** 
-Administración centralizada: Toda la inteligencia de la red queda centralizada como una
-única entidad lógica frente a todas las aplicaciones, motores de políticas y demás
-dispositivos, permitiendo una configuración y orquestación dinámica frente a cualquier
-nuevo requerimiento. Adicionalmente SDN interactúa y relaciona el hardware con el
-software, facilitando la administración de cualquier dispositivo físico o virtual en la red.
+### **A General SDN-based IoT Framework with NVF Implementation** tomado de https://inria.hal.science/hal-01197042/
+este documeto muestra como el protocolo SDN es bastante importante para el proyecto que se esta realizando.
 ## Tipos de SDN
 ### **Hybrid Networking SDN y SD-WAN: Interoperabilidad de arquitecturas de redes tradicionales y redes definidas por software en la era de la digitalización** Tomado de http://sedici.unlp.edu.ar/handle/10915/136235
 La presente tesis examina la evolución de las redes empresariales hacia el paradigma SDN, incluyendo SD-Access, SD-Data Center y SD-WAN. Se abordan los fundamentos de estas tecnologías, la programabilidad de hardware abierto y la implementación de protocolos estandarizados de próxima generación. Se realizan pruebas de concepto en ambientes de emulación y con equipos físicos, lo que valida la integración de SDN basadas en programabilidad con redes tradicionales.
